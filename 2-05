@@ -1,0 +1,22 @@
+// C++ code
+//
+
+#include <Servo.h>
+
+Servo servoNumber1;
+
+void setup()
+{
+  // setup servo pins
+  servoNumber1.attach(2);
+  servoNumber1.write(0);
+}
+
+void loop()
+{
+// Put your main code here to run repeatedly:
+  servoNumber1.write(180);
+  delay(1000); // Wait for 1000 millisecond(s)
+  servoNumber1.write(0);
+  delay(1000); // Wait for 1000 millisecond(s)
+}
